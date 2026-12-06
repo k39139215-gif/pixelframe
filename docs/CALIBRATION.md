@@ -1,3 +1,3 @@
 # Pixelframe OCR & Scenegraph Notes
 
-- Calibration pass 6: typography bounding-box refinement.
+- Calibration pass 7: typography bounding-box refinement.
